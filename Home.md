@@ -3,6 +3,7 @@ Welcome to the spack-sdploy wiki!
 Quick links:
 
 [Glossary](https://github.com/epfl-scitas/spack-sdploy/wiki/Glossary)
+[Mémoire](https://github.com/epfl-scitas/spack-sdploy/wiki/Mémoire)
 
 Future developments, ideas and directions.
 
